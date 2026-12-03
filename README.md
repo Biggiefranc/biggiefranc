@@ -1,24 +1,7 @@
-Samuel França 👋
+Samuel França 
 
 Front-end Developer | UI/UX Designer | Full-stack Developer Trainee
 
-Building digital experiences through code, creativity and design.
-
-![Github](https://img.shields.io/badge/GitHub-biggiefranc-8B5CF6?style=flat-square&logo=github&logoColor=white)" (https://github.com/biggiefranc)
-
----
-
-👨‍💻 About Me
-
-I'm a technology student passionate about software development, interface design and digital experiences.
-
-- 💻 Focused on Front-end Development.
-- 🎨 Interested in UI/UX Design and user-centered interfaces.
-- ⚙️ Learning Back-end Development and system integration.
-- 🚀 Building projects that combine functionality and design.
-- 📚 Always learning and improving my skills.
-
----
 
 🛠️ Tech Stack
 
