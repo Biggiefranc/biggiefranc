@@ -1,22 +1,31 @@
 
-<h1 align="center">Samuel França</h1>
 
-<h3 align="center">
-  Frontend Developer · UI/UX Designer · Full-stack Trainee
-</h3>
+<div align="center">
 
-<p align="center">
-  Aspirante, amante e entusiasta da tecnologia.
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=CC0000&height=160&section=header&text=Hello,%20World!&fontSize=38&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn" alt="Header" />
 
-<p align="center">
-  <a href="https://github.com/Biggiefranc">
-    <img src="https://img.shields.io/badge/GitHub-Biggiefranc-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=CC0000&center=true&vCenter=true&width=480&lines=Always+Learning%2C+Always+Building;Turning+Ideas+Into+Code" alt="Developer introduction" />
+
+<br/>
+
+<a href="https://github.com/Biggiefranc?tab=repositories">
+  <img src="https://img.shields.io/badge/Repositories-Explore-CC0000?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://github.com/Biggiefranc">
+  <img src="https://img.shields.io/badge/GitHub-Connect-CC0000?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/>
+
+<i>"Connecting systems. Building networks. Shaping the future."</i>
+
+</div>
+
+<h3 align="center">Samuel França | Full-Stack Developer in Progress</h3>
+
+<p align="center">Aspirante, amante e entusiasta da tecnologia.</p>
 
 ---
-
 
 ## 👨‍💻 Sobre mim
 
@@ -32,103 +41,60 @@ Recentemente migrei para Linux e tenho explorado o sistema, sua personalização
 
 Estou sempre experimentando novas tecnologias, desenvolvendo projetos e ampliando meus conhecimentos.
 
+---
 
-### 💡 Meus interesses
+## 💡 Meus interesses
 
 <p>
-  <img src="https://img.shields.io/badge/Web%20Development-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/Mobile%20Development-3DDC84?style=flat-square&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/UI%2FUX%20Design-F24E1E?style=flat-square&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Computer%20Networks-0078D4?style=flat-square&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Open%20Source-3DA639?style=flat-square&logo=opensourceinitiative&logoColor=white" />
+  <img src="https://img.shields.io/badge/Web%20Development-CC0000?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/Mobile%20Development-CC0000?style=flat-square&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/UI%2FUX%20Design-CC0000?style=flat-square&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Network%20Infrastructure-CC0000?style=flat-square&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-CC0000?style=flat-square&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Open%20Source-CC0000?style=flat-square&logo=opensourceinitiative&logoColor=white" />
 </p>
 
 ---
 
-## ⚡ Tecnologias e ferramentas
+## ⚡ Tech Stack
 
-### 💻 Linguagens de programação
+<div align="center">
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,cpp,html,css,swift" />
-</p>
+<img src="https://skillicons.dev/icons?i=python,java,js,cpp,html,css,swift,nodejs,express,firebase,mysql,vite,react,qt,cmake,vscode,idea,eclipse,apple,linux,ubuntu,git,github,figma&theme=dark" />
 
-### ⚙️ Frameworks e Backend
+</div>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,firebase,mysql,vite" />
-</p>
-
-### 🖥️ IDEs e editores
-
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,idea,eclipse" />
-</p>
-
-### 🧩 Desenvolvimento Desktop
-
-<p>
-  <img src="https://skillicons.dev/icons?i=qt,cmake" />
-</p>
-
-
-## 🛠️ Ferramentas, plataformas e ambientes
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=apple,linux,ubuntu,git,github,figma,vscode,idea,eclipse,qt,cmake" />
-</p>
-
-### 🍎 Ecossistema Apple
-
-<p>
-  <img src="https://img.shields.io/badge/Apple-000000?style=for-the-badge&logo=apple&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apple%20Foundation%20Academy-000000?style=for-the-badge&logo=apple&logoColor=white" />
-</p>
-
-### 🐧 Linux & Open Source
-
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/KDE-1D99F3?style=for-the-badge&logo=kde&logoColor=white" />
-  <img src="https://img.shields.io/badge/Open%20Source-3DA639?style=for-the-badge&logo=opensourceinitiative&logoColor=white" />
-</p>
-
-### 🎨 Design & Desenvolvimento
-
-<p>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" />
-  <img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white" />
-</p>
-
-### 🔧 Versionamento e ferramentas
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" />
-  <img src="https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white" />
-</p>
+---
 
 ## 🎓 Experiências e formação
 
 ### 🍎 Apple Foundation Academy
 
 <p>
-  <img src="https://img.shields.io/badge/Apple-Foundation%20Academy-000000?style=for-the-badge&logo=apple&logoColor=white" />
-  <img src="https://img.shields.io/badge/2026-Concluído-555555?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Apple-Foundation%20Academy-CC0000?style=for-the-badge&logo=apple&logoColor=white" />
+  <img src="https://img.shields.io/badge/2026-Concluído-CC0000?style=for-the-badge" />
 </p>
 
 Formação concluída após seis meses de aprendizado e desenvolvimento de soluções tecnológicas no ecossistema Apple.
 
+### 🌐 Huawei ICT Academy | IFCE
+
+<p>
+  <img src="https://img.shields.io/badge/Huawei-ICT%20Academy-CC0000?style=for-the-badge&logo=huawei&logoColor=white" />
+  <img src="https://img.shields.io/badge/IFCE-Educação-CC0000?style=for-the-badge" />
+</p>
+
+**Bolsista e Mentor Aprendiz em Redes**
+
+**Área de atuação:** Network Infrastructure (Infraestrutura de Redes).
+
+Aprofundando conhecimentos em infraestrutura de redes, conectividade, equipamentos de rede, arquitetura e tecnologias de comunicação, além de participar de atividades de aprendizado e apoio à comunidade acadêmica.
+
 ### 🐧 Linux & Open Source
 
 <p>
-  <img src="https://img.shields.io/badge/Linux-Explorando-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Open%20Source-Enthusiast-3DA639?style=for-the-badge&logo=opensourceinitiative&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-Explorando-CC0000?style=for-the-badge&logo=linux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Open%20Source-Enthusiast-CC0000?style=for-the-badge&logo=opensourceinitiative&logoColor=white" />
 </p>
 
 Recentemente migrado para Linux, explorando sistemas operacionais, personalização e ferramentas open source.
@@ -142,20 +108,48 @@ Recentemente migrado para Linux, explorando sistemas operacionais, personalizaç
 Launcher para Linux desenvolvido com foco em simplicidade, produtividade e uma interface moderna.
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,qt" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,qt&theme=dark" />
 </p>
-
-[![Repositório](https://img.shields.io/badge/Ver%20projeto-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Biggiefranc/FinDor)
 
 ### 📚 DevCursos+
 
 Plataforma de cursos digitais desenvolvida para proporcionar uma experiência de aprendizagem acessível e organizada.
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,nodejs,express,firebase,mysql" />
+  <img src="https://skillicons.dev/icons?i=js,nodejs,express,firebase,mysql&theme=dark" />
 </p>
 
-[![Repositório](https://img.shields.io/badge/Ver%20projeto-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Biggiefranc/Devcursos-)
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Biggiefranc&show_icons=true&hide_border=true&bg_color=0D1117&title_color=CC0000&text_color=FFFFFF&icon_color=CC0000&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Biggiefranc&layout=compact&hide_border=true&bg_color=0D1117&title_color=CC0000&text_color=FFFFFF" />
+
+<br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=Biggiefranc&hide_border=true&background=0D1117&ring=CC0000&fire=CC0000&currStreakLabel=CC0000&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFFFFF" />
+
+</div>
 
 ---
+
+## 🤝 Let's Connect!
+
+<div align="center">
+
+<a href="https://github.com/Biggiefranc">
+  <img src="https://img.shields.io/badge/GitHub-Connect-CC0000?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/>
+
+<i>"Keep learning. Keep building. Keep growing."</i>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=CC0000&height=90&section=footer" />
 
