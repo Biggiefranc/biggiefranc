@@ -84,9 +84,9 @@ Formação concluída após seis meses de aprendizado e desenvolvimento de solu�
   <img src="https://img.shields.io/badge/IFCE-Educação-CC0000?style=for-the-badge" />
 </p>
 
-**Bolsista e Mentor Aprendiz em Redes**
+**Aprendiz em Redes**
 
-**Área de atuação:** Network Infrastructure (Infraestrutura de Redes).
+**Área de atuação:** Infraestrutura de Redes.
 
 Aprofundando conhecimentos em infraestrutura de redes, conectividade, equipamentos de rede, arquitetura e tecnologias de comunicação, além de participar de atividades de aprendizado e apoio à comunidade acadêmica.
 
