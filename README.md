@@ -33,17 +33,7 @@ Gosto de explorar diferentes áreas da tecnologia, mas é na programação, no d
 
 Atualmente, curso **Técnico em Informática no IFCE**, no **5º período**.
 
-Tenho interesse em desenvolvimento web e mobile, criando sites e aplicações desde o design das interfaces até a implementação do código. UI/UX Design é uma das áreas que mais exploro, buscando unir estética, usabilidade e funcionalidade.
 
-Também gosto bastante de redes de computadores e estou sempre aprofundando meus conhecimentos nessa área.
-
-Recentemente migrei para Linux e tenho explorado o sistema, sua personalização e o ecossistema open source.
-
-Estou sempre experimentando novas tecnologias, desenvolvendo projetos e ampliando meus conhecimentos.
-
----
-
-## 💡 Meus interesses
 
 <p>
   <img src="https://img.shields.io/badge/Web%20Development-CC0000?style=flat-square&logo=html5&logoColor=white" />
@@ -66,7 +56,6 @@ Estou sempre experimentando novas tecnologias, desenvolvendo projetos e ampliand
 
 ---
 
-## 🎓 Experiências e formação
 
 ### 🍎 Apple Foundation Academy
 
@@ -90,18 +79,7 @@ Formação concluída após seis meses de aprendizado e desenvolvimento de solu�
 
 Aprofundando conhecimentos em infraestrutura de redes, conectividade, equipamentos de rede, arquitetura e tecnologias de comunicação, além de participar de atividades de aprendizado e apoio à comunidade acadêmica.
 
-### 🐧 Linux & Open Source
 
-<p>
-  <img src="https://img.shields.io/badge/Linux-Explorando-CC0000?style=for-the-badge&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Open%20Source-Enthusiast-CC0000?style=for-the-badge&logo=opensourceinitiative&logoColor=white" />
-</p>
-
-Recentemente migrado para Linux, explorando sistemas operacionais, personalização e ferramentas open source.
-
----
-
-## 🚀 Projetos em destaque
 
 ### 🔍 FinDor
 
